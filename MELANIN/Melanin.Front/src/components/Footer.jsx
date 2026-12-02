@@ -81,7 +81,7 @@ export default function Footer() {
 
       {/* Contenu principal */}
       <div
-        className="ppy-6 px-4 flex flex-col items-center gap-8 lg:py-3 lg:px-10 lg:flex-row lg:items-stretch lg:gap-16"
+        className="py-6 px-4 flex flex-col items-center gap-8 lg:py-3 lg:px-10 lg:flex-row lg:items-stretch lg:gap-16"
       >
           {/* Logo + texte : toujours côte à côte */}
           <div className="flex items-center gap-4 lg:gap-16">
