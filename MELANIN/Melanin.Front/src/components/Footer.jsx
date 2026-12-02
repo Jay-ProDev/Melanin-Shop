@@ -9,11 +9,11 @@ export default function Footer() {
     >
       {/* Barre de réassurance */}
       <div
-        className="grid grid-cols-4 border-b
+        className="grid grid-cols-2 md:grid-cols-4 border-b
                 border-beige-dark dark:border-[#1F1F1F]"
       >
         <div
-          className="flex flex-col items-center py-2 border-r
+          className="flex flex-col items-center text-center py-2 px-2 border-r border-b md:border-b-0
                     border-beige-dark dark:border-[#1F1F1F]"
         >
           <p
@@ -30,7 +30,7 @@ export default function Footer() {
           </p>
         </div>
         <div
-          className="flex flex-col items-center py-2 border-r
+          className="flex flex-col items-center text-center py-2 px-2 border-b md:border-b-0 md:border-r
                     border-beige-dark dark:border-[#1F1F1F]"
         >
           <p
@@ -47,7 +47,7 @@ export default function Footer() {
           </p>
         </div>
         <div
-          className="flex flex-col items-center py-2 border-r
+          className="flex flex-col items-center text-center py-2 px-2 border-r
                     border-beige-dark dark:border-[#1F1F1F]"
         >
           <p
@@ -63,7 +63,7 @@ export default function Footer() {
             Sous 14 jours
           </p>
         </div>
-        <div className="flex flex-col items-center py-2">
+        <div className="flex flex-col items-center text-center py-2 px-2">
           <p
             className="text-[11px] tracking-[2px] font-medium
                         text-brown-dark dark:text-white"
@@ -81,101 +81,103 @@ export default function Footer() {
 
       {/* Contenu principal */}
       <div
-        className="py-3 px-10 flex items-stretch gap-16"
+        className="ppy-6 px-4 flex flex-col items-center gap-8 lg:py-3 lg:px-10 lg:flex-row lg:items-stretch lg:gap-16"
       >
-          {/* Logo */}
-          <img
-            src="/melanin-favicon.svg"
-            alt="Melanin"
-            className="w-20 h-20 object-cover rounded-xl self-center"
-          />
+          {/* Logo + texte : toujours côte à côte */}
+          <div className="flex items-center gap-4 lg:gap-16">
+            <img
+              src="/melanin-favicon.svg"
+              alt="Melanin"
+              className="w-16 h-16 lg:w-20 lg:h-20 object-cover rounded-xl"
+            />
 
-          {/* MELANIN + texte + réseaux */}
-          <div>
-            <Link
-              to="/"
-              className="font-serif text-[18px] tracking-[4px]
-                              text-brown dark:text-rose-gold"
-            >
-              MELANIN
-            </Link>
-            <p
-              className="text-[12px] mt-3 max-w-[220px] leading-relaxed
-                          text-brown-light dark:text-[#555]"
-            >
-              Wigs, mèches et soins capillaires de qualité premium pour sublimer
-              votre beauté.
-            </p>
+            {/* MELANIN + texte + réseaux */}
+            <div>
+              <Link
+                to="/"
+                className="font-serif text-[18px] tracking-[4px]
+                                text-brown dark:text-rose-gold"
+              >
+                MELANIN
+              </Link>
+              <p
+                className="text-[12px] mt-3 max-w-[220px] leading-relaxed
+                            text-brown-light dark:text-[#555]"
+              >
+                Wigs, mèches et soins capillaires de qualité premium pour sublimer
+                votre beauté.
+              </p>
 
-            {/* Réseaux sociaux */}
-            <div className="flex gap-4 mt-4">
-              <a
-                href="https://instagram.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-brown-light dark:text-[#666] hover:text-gold dark:hover:text-rose-gold"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
+              {/* Réseaux sociaux */}
+              <div className="flex gap-4 mt-4">
+                <a
+                  href="https://instagram.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-brown-light dark:text-[#666] hover:text-gold dark:hover:text-rose-gold"
                 >
-                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-                </svg>
-              </a>
-              <a
-                href="https://tiktok.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-brown-light dark:text-[#666] hover:text-gold dark:hover:text-rose-gold"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                  </svg>
+                </a>
+                <a
+                  href="https://tiktok.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-brown-light dark:text-[#666] hover:text-gold dark:hover:text-rose-gold"
                 >
-                  <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
-                </svg>
-              </a>
-              <a
-                href="https://facebook.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-brown-light dark:text-[#666] hover:text-gold dark:hover:text-rose-gold"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                  </svg>
+                </a>
+                <a
+                  href="https://facebook.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-brown-light dark:text-[#666] hover:text-gold dark:hover:text-rose-gold"
                 >
-                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
-                </svg>
-              </a>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                  </svg>
+                </a>
+              </div>
             </div>
-          </div>
-        
+          </div>                                                       { /*  flex flex-wrap gap-x-8 gap-y-6 lg:gap-x-10 xl:gap-x-24 lg:ml-auto*/}
+
           {/* Colonnes de liens */}
-          <div className="flex gap-24 ml-auto">
+          <div className="flex flex-wrap justify-center lg:justify-start text-center lg:text-left gap-x-8 gap-y-6 lg:gap-x-10 xl:gap-x-24 lg:ml-auto">
             <div className="flex flex-col gap-2">
               <p className="text-[11px] tracking-[2px] text-gold dark:text-rose-gold">
                 BOUTIQUE
@@ -249,10 +251,10 @@ export default function Footer() {
 
       {/* Paiement + Copyright */}
       <div
-        className="border-t py-2 px-10
+        className="border-t py-2 px-4 lg:px-10
                 border-beige-dark dark:border-[#1A1A1A]"
       >
-        <div className="flex justify-between items-center">
+        <div className="flex flex-col items-center gap-2 md:flex-row md:justify-between">
           <p
             className="text-[11px] tracking-[1px]
                         text-brown-light dark:text-[#444]"
