@@ -51,7 +51,7 @@ export default function ProductCard({ product }) {
       </div>
 
       {/* Infos */}
-      <div className="p-4 space-y-2">
+      <div className="p-3 sm:p-4 space-y-2">
         <h3 className="text-brown dark:text-rose-gold font-serif text-sm tracking-wide uppercase truncate">
           {product.name}
         </h3>
@@ -63,7 +63,7 @@ export default function ProductCard({ product }) {
         <button
           onClick={handleAddToCart}
           disabled={product.stockQuantity === 0}
-          className="w-full py-2 text-xs tracking-widest uppercase bg-brown dark:bg-rose-gold text-white dark:text-black rounded hover:opacity-90 transition-opacity disabled:opacity-40 disabled:cursor-not-allowed"
+          className="w-full py-2 text-xs sm:tracking-widest uppercase bg-brown dark:bg-rose-gold text-white dark:text-black rounded hover:opacity-90 transition-opacity disabled:opacity-40 disabled:cursor-not-allowed"
         >
           {cartMessage === "✓"
             ? "✓ Ajouté !"
