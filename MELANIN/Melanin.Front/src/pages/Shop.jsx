@@ -79,7 +79,7 @@ export default function Shop() {
       </div>
 
       <div className="flex flex-col gap-6 lg:flex-row lg:gap-10">
-        {/* Catégories : suivent le défilement (sticky) */}
+        {/* Catégories : au-dessus des produits sur téléphone, colonne sticky sur ordinateur */}
         <aside className="lg:w-44 lg:shrink-0 lg:self-start lg:sticky lg:top-24">
           <h2 className="font-serif text-sm tracking-widest uppercase text-brown dark:text-rose-gold mb-4">
             Catégories
