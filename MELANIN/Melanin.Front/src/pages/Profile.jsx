@@ -146,7 +146,7 @@ export default function Profile() {
           {!editingMember ? (
             <div className="flex flex-col gap-4">
               <div className="flex gap-4">
-                <div className="flex flex-col gap-1 flex-1">
+                <div className="flex flex-col gap-1 flex-1 min-w-0">
                   <span className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                     PRÉNOM
                   </span>
@@ -154,7 +154,7 @@ export default function Profile() {
                     {member?.firstName}
                   </span>
                 </div>
-                <div className="flex flex-col gap-1 flex-1">
+                <div className="flex flex-col gap-1 flex-1 min-w-0">
                   <span className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                     NOM
                   </span>
@@ -175,7 +175,7 @@ export default function Profile() {
           ) : (
             <form action={memberAction} className="flex flex-col gap-4">
               <div className="flex gap-4">
-                <div className="flex flex-col gap-1 flex-1">
+                <div className="flex flex-col gap-1 flex-1 min-w-0">
                   <label className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                     PRÉNOM
                   </label>
@@ -188,7 +188,7 @@ export default function Profile() {
                       dark:bg-[#111] dark:border-[#2A2A2A] dark:text-white dark:focus:border-rose-gold"
                   />
                 </div>
-                <div className="flex flex-col gap-1 flex-1">
+                <div className="flex flex-col gap-1 flex-1 min-w-0">
                   <label className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                     NOM
                   </label>
@@ -283,7 +283,7 @@ export default function Profile() {
                   </span>
                 </div>
                 <div className="flex gap-4">
-                  <div className="flex flex-col gap-1 flex-1">
+                  <div className="flex flex-col gap-1 flex-1 min-w-0">
                     <span className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                       VILLE
                     </span>
@@ -291,7 +291,7 @@ export default function Profile() {
                       {address.city}
                     </span>
                   </div>
-                  <div className="flex flex-col gap-1 flex-1">
+                  <div className="flex flex-col gap-1 flex-1 min-w-0">
                     <span className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                       CODE POSTAL
                     </span>
@@ -348,7 +348,7 @@ export default function Profile() {
                 />
               </div>
               <div className="flex gap-4">
-                <div className="flex flex-col gap-1 flex-1">
+                <div className="flex flex-col gap-1 flex-1 min-w-0">
                   <label className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                     VILLE
                   </label>
@@ -361,7 +361,7 @@ export default function Profile() {
                       dark:bg-[#111] dark:border-[#2A2A2A] dark:text-white dark:focus:border-rose-gold"
                   />
                 </div>
-                <div className="flex flex-col gap-1 flex-1">
+                <div className="flex flex-col gap-1 flex-1 min-w-0">
                   <label className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                     CODE POSTAL
                   </label>

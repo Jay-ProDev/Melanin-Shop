@@ -62,7 +62,7 @@ export default function Register() {
         className="flex flex-col gap-4 w-full max-w-[440px]"
       >
         <div className="flex gap-4">
-          <div className="flex flex-col gap-1 flex-1">
+          <div className="flex flex-col gap-1 flex-1 min-w-0">
             <label
               htmlFor="reg-firstName"
               className="text-[11px] tracking-[2px]
@@ -81,7 +81,7 @@ export default function Register() {
                                 dark:focus:border-rose-gold"
             />
           </div>
-          <div className="flex flex-col gap-1 flex-1">
+          <div className="flex flex-col gap-1 flex-1 min-w-0">  
             <label
               htmlFor="reg-lastName"
               className="text-[11px] tracking-[2px]
