@@ -29,6 +29,9 @@ export default function MiniCart() {
     };
   }, [token, cartCount]);
 
+  // Rien à afficher si le panier est vide
+  if (items.length === 0) return null;
+
   const total = items.reduce(
     (sum, item) => sum + item.unitPrice * item.quantity,
     0,
@@ -40,41 +43,33 @@ export default function MiniCart() {
         Mon panier
       </h2>
 
-      {items.length === 0 ? (
-        <p className="text-xs text-brown/50 dark:text-rose-gold/50">
-          Votre panier est vide
-        </p>
-      ) : (
-        <>
-          <ul className="space-y-3 max-h-80 overflow-y-auto pr-1">
-            {items.map((item) => (
-              <li key={item.id} className="text-xs">
-                <p className="text-brown dark:text-rose-gold truncate">
-                  {item.productName}
-                </p>
-                <div className="flex justify-between text-brown/60 dark:text-rose-gold/60">
-                  <span>× {item.quantity}</span>
-                  <span>{(item.unitPrice * item.quantity).toFixed(2)} €</span>
-                </div>
-              </li>
-            ))}
-          </ul>
+      <ul className="space-y-3 max-h-80 overflow-y-auto pr-1">
+        {items.map((item) => (
+          <li key={item.id} className="text-xs">
+            <p className="text-brown dark:text-rose-gold truncate">
+              {item.productName}
+            </p>
+            <div className="flex justify-between text-brown/60 dark:text-rose-gold/60">
+              <span>× {item.quantity}</span>
+              <span>{(item.unitPrice * item.quantity).toFixed(2)} €</span>
+            </div>
+          </li>
+        ))}
+      </ul>
 
-          <div className="flex justify-between mt-4 pt-4 border-t border-beige-dark dark:border-zinc-700 text-sm font-semibold text-brown dark:text-rose-gold">
-            <span>Total</span>
-            <span>{total.toFixed(2)} €</span>
-          </div>
+      <div className="flex justify-between mt-4 pt-4 border-t border-beige-dark dark:border-zinc-700 text-sm font-semibold text-brown dark:text-rose-gold">
+        <span>Total</span>
+        <span>{total.toFixed(2)} €</span>
+      </div>
 
-          <Link
-            to="/cart"
-            className="block mt-2 text-center px-4 py-2 text-xs tracking-widest uppercase rounded
-                       bg-brown text-white dark:bg-rose-gold dark:text-black
-                       hover:opacity-90 transition-opacity"
-          >
-            Voir le panier
-          </Link>
-        </>
-      )}
+      <Link
+        to="/cart"
+        className="block mt-2 text-center px-4 py-2 text-xs tracking-widest uppercase rounded
+                   bg-brown text-white dark:bg-rose-gold dark:text-black
+                   hover:opacity-90 transition-opacity"
+      >
+        Voir le panier
+      </Link>
     </div>
   );
 }
