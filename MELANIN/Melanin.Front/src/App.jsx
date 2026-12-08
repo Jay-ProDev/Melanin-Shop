@@ -1,5 +1,6 @@
 import { Route, Routes, Navigate } from "react-router";
 import Navbar from "./components/Navbar";
+import ScrollToTop from "./components/ScrollToTop";
 import Footer from "./components/Footer";
 import RequireAuth from "./components/RequireAuth";
 import RequireAdmin from "./components/RequireAdmin";
@@ -29,6 +30,7 @@ import NotFound from "./pages/NotFound";
 function App() {
   return (
     <div className="min-h-screen bg-beige-light dark:bg-[#0A0A0A]">
+      <ScrollToTop />
       <Navbar />
       <main>
         <Routes>
