@@ -75,7 +75,7 @@ export default function Dashboard() {
 
   return (
     <section className="max-w-7xl mx-auto px-6 py-10">
-      <div className="flex justify-between items-center mb-10">
+      <div className="flex flex-col gap-6 mb-10 md:flex-row md:justify-between md:items-center">
         <div>
           <h1 className="text-3xl font-serif tracking-widest uppercase text-brown dark:text-rose-gold">
             Dashboard
@@ -84,7 +84,7 @@ export default function Dashboard() {
             {products.length} produit(s)
           </p>
         </div>
-        <div className="flex items-stretch gap-6">
+        <div className="flex flex-wrap items-stretch gap-6">
           {/* Catalogue : ce que la boutique vend */}
           <div className="flex flex-col gap-2">
             <p className="text-[10px] tracking-[2px] uppercase text-brown/50 dark:text-rose-gold/50">
@@ -107,7 +107,7 @@ export default function Dashboard() {
           </div>
 
           {/* Séparateur vertical */}
-          <div className="w-px bg-beige-dark dark:bg-zinc-700" />
+          <div className="hidden sm:block w-px bg-beige-dark dark:bg-zinc-700" />
 
           {/* Ventes : ce qui a été acheté */}
           <div className="flex flex-col gap-2">
