@@ -123,16 +123,8 @@ export default function AdminOrderDetail() {
         </h1>
       </div>
 
-      {/* Infos en-tête : numéro, date, statut */}
+      {/* Infos en-tête : date et statut */}
       <div className="flex justify-center gap-12 mb-10 pb-8 border-b border-beige-dark dark:border-[#2A2A2A]">
-        <div className="text-center">
-          <p className="text-[11px] tracking-[2px] mb-2 text-brown-light dark:text-[#999]">
-            COMMANDE N°
-          </p>
-          <p className="font-serif text-[18px] text-brown-dark dark:text-white">
-            #{order.id}
-          </p>
-        </div>
         <div className="text-center">
           <p className="text-[11px] tracking-[2px] mb-2 text-brown-light dark:text-[#999]">
             DATE

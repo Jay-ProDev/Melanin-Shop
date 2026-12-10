@@ -78,9 +78,9 @@ export default function Shop() {
         />
       </div>
 
-      <div className="flex gap-10">
-        {/* Catégories : suivent le défilement (sticky) */}
-        <aside className="w-44 shrink-0 self-start sticky top-24">
+      <div className="flex flex-col gap-6 lg:flex-row lg:gap-10">
+        {/* Catégories : au-dessus des produits sur téléphone, colonne sticky sur ordinateur */}
+        <aside className="lg:w-44 lg:shrink-0 lg:self-start lg:sticky lg:top-24">
           <h2 className="font-serif text-sm tracking-widest uppercase text-brown dark:text-rose-gold mb-4">
             Catégories
           </h2>
@@ -89,7 +89,7 @@ export default function Shop() {
               Aucune catégorie
             </p>
           ) : (
-            <div className="space-y-2">
+            <div className="flex flex-wrap gap-x-5 gap-y-2 lg:flex-col lg:gap-2">
               {categories.map((cat) => (
                 <label
                   key={cat.id}
@@ -121,7 +121,7 @@ export default function Shop() {
               Aucun produit trouvé
             </p>
           ) : (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-6">
               {filteredProducts.map((product) => (
                 <ProductCard key={product.id} product={product} />
               ))}

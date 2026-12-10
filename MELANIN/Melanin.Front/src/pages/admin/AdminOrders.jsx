@@ -160,12 +160,12 @@ export default function AdminOrders() {
                     </td>
                     <td className="py-4 px-2">
                       <span
-                        className={`text-[10px] tracking-[1px] px-2 py-1 ${getOrderStatusStyle(order.status)}`}
+                        className={`text-[10px] tracking-[1px] px-2 py-1 whitespace-nowrap ${getOrderStatusStyle(order.status)}`}
                       >
                         {formatOrderStatus(order.status).toUpperCase()}
                       </span>
                     </td>
-                    <td className="py-4 px-2 text-right text-[14px] font-serif text-brown-dark dark:text-white">
+                    <td className="py-4 px-2 text-right text-[14px] font-serif whitespace-nowrap text-brown-dark dark:text-white">
                       {order.totalPrice.toFixed(2)} €
                     </td>
                   </tr>

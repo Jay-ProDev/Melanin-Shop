@@ -193,10 +193,15 @@ export default function Cart() {
                   {item.capSize && <span>Bonnet : {item.capSize}</span>}
                 </div>
 
-                {/* Prix unitaire */}
-                <p className="text-sm text-gold dark:text-gold-light">
-                  {item.unitPrice.toFixed(2)} € / unité
-                </p>
+                {/* Prix unitaire + sous-total */}
+                <div className="flex justify-between items-center gap-4">
+                  <p className="text-sm text-gold dark:text-gold-light">
+                    {item.unitPrice.toFixed(2)} € / unité
+                  </p>
+                  <p className="font-semibold text-brown dark:text-rose-gold">
+                    {(item.unitPrice * item.quantity).toFixed(2)} €
+                  </p>
+                </div>
 
                 {/* Quantité + supprimer */}
                 <div className="flex items-center gap-4">
@@ -228,13 +233,6 @@ export default function Cart() {
                     Supprimer
                   </button>
                 </div>
-              </div>
-
-              {/* Sous-total */}
-              <div className="shrink-0 text-right">
-                <p className="font-semibold text-brown dark:text-rose-gold">
-                  {(item.unitPrice * item.quantity).toFixed(2)} €
-                </p>
               </div>
             </div>
           ))}

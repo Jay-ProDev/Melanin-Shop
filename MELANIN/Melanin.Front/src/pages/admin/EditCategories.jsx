@@ -100,14 +100,14 @@ export default function Categories() {
           name="name"
           required
           placeholder="Nom"
-          className="flex-1 px-4 py-2 border border-beige-dark dark:border-zinc-700 rounded bg-white dark:bg-zinc-900 text-brown dark:text-rose-gold placeholder:text-brown/30 dark:placeholder:text-rose-gold/30 outline-none focus:border-gold dark:focus:border-rose-gold transition-colors"
+          className="flex flex-col gap-1 flex-1 min-w-0 border border-beige-dark dark:border-zinc-700 rounded bg-white dark:bg-zinc-900 text-brown dark:text-rose-gold placeholder:text-brown/30 dark:placeholder:text-rose-gold/30 outline-none focus:border-gold dark:focus:border-rose-gold transition-colors"
         />
         <input
           type="text"
           name="slug"
           required
           placeholder="Slug"
-          className="flex-1 px-4 py-2 border border-beige-dark dark:border-zinc-700 rounded bg-white dark:bg-zinc-900 text-brown dark:text-rose-gold placeholder:text-brown/30 dark:placeholder:text-rose-gold/30 outline-none focus:border-gold dark:focus:border-rose-gold transition-colors"
+          className="flex flex-col gap-1 flex-1 min-w-0 border border-beige-dark dark:border-zinc-700 rounded bg-white dark:bg-zinc-900 text-brown dark:text-rose-gold placeholder:text-brown/30 dark:placeholder:text-rose-gold/30 outline-none focus:border-gold dark:focus:border-rose-gold transition-colors"
         />
         <button
           type="submit"
@@ -137,14 +137,14 @@ export default function Categories() {
                     name="name"
                     required
                     defaultValue={cat.name}
-                    className="flex-1 px-4 py-2 border border-gold dark:border-rose-gold rounded bg-white dark:bg-zinc-900 text-brown dark:text-rose-gold outline-none"
+                    className="flex flex-col gap-1 flex-1 min-w-0 border border-gold dark:border-rose-gold rounded bg-white dark:bg-zinc-900 text-brown dark:text-rose-gold outline-none"
                   />
                   <input
                     type="text"
                     name="slug"
                     required
                     defaultValue={cat.slug}
-                    className="flex-1 px-4 py-2 border border-gold dark:border-rose-gold rounded bg-white dark:bg-zinc-900 text-brown dark:text-rose-gold outline-none"
+                    className="flex flex-col gap-1 flex-1 min-w-0 border border-gold dark:border-rose-gold rounded bg-white dark:bg-zinc-900 text-brown dark:text-rose-gold outline-none"
                   />
                   <button
                     type="submit"

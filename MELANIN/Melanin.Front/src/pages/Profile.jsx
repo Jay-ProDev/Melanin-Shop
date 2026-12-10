@@ -115,7 +115,7 @@ export default function Profile() {
       <div className="w-full max-w-[920px] grid grid-cols-1 md:grid-cols-2 gap-16">
         {/* Section Mes informations */}
         <div>
-          <div className="flex items-center justify-between mb-2">
+          <div className="flex items-center justify-between mb-8">
             <h2 className="font-serif text-[26px] text-brown-dark dark:text-white">
               Mes informations
             </h2>
@@ -125,16 +125,13 @@ export default function Profile() {
                   setEditingMember(true);
                   setMemberSuccess("");
                 }}
-                className="text-[11px] tracking-[2px] hover:opacity-70 cursor-pointer
-                  text-brown-light dark:text-[#999]"
+                className="text-[11px] tracking-[2px] px-3 py-1 border hover:opacity-70
+                text-gold border-gold dark:text-rose-gold dark:border-rose-gold"
               >
                 MODIFIER
               </button>
             )}
           </div>
-          <p className="text-[13px] mb-8 text-brown-light dark:text-[#777]">
-            Vos informations personnelles
-          </p>
 
           {memberError && (
             <p className="text-[13px] mb-4 text-red-500">{memberError}</p>
@@ -146,7 +143,7 @@ export default function Profile() {
           {!editingMember ? (
             <div className="flex flex-col gap-4">
               <div className="flex gap-4">
-                <div className="flex flex-col gap-1 flex-1">
+                <div className="flex flex-col gap-1 flex-1 min-w-0">
                   <span className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                     PRÉNOM
                   </span>
@@ -154,7 +151,7 @@ export default function Profile() {
                     {member?.firstName}
                   </span>
                 </div>
-                <div className="flex flex-col gap-1 flex-1">
+                <div className="flex flex-col gap-1 flex-1 min-w-0">
                   <span className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                     NOM
                   </span>
@@ -175,7 +172,7 @@ export default function Profile() {
           ) : (
             <form action={memberAction} className="flex flex-col gap-4">
               <div className="flex gap-4">
-                <div className="flex flex-col gap-1 flex-1">
+                <div className="flex flex-col gap-1 flex-1 min-w-0">
                   <label className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                     PRÉNOM
                   </label>
@@ -188,7 +185,7 @@ export default function Profile() {
                       dark:bg-[#111] dark:border-[#2A2A2A] dark:text-white dark:focus:border-rose-gold"
                   />
                 </div>
-                <div className="flex flex-col gap-1 flex-1">
+                <div className="flex flex-col gap-1 flex-1 min-w-0">
                   <label className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                     NOM
                   </label>
@@ -243,7 +240,7 @@ export default function Profile() {
 
         {/* Section Mon adresse */}
         <div>
-          <div className="flex items-center justify-between mb-2">
+          <div className="flex items-center justify-between mb-8">
             <h2 className="font-serif text-[26px] text-brown-dark dark:text-white">
               Mon adresse
             </h2>
@@ -253,16 +250,13 @@ export default function Profile() {
                   setEditingAddress(true);
                   setAddressSuccess("");
                 }}
-                className="text-[11px] tracking-[2px] hover:opacity-70 cursor-pointer
-                  text-brown-light dark:text-[#999]"
+                className="text-[11px] tracking-[2px] px-3 py-1 border hover:opacity-70
+                text-gold border-gold dark:text-rose-gold dark:border-rose-gold"
               >
                 {address ? "MODIFIER" : "AJOUTER"}
               </button>
             )}
           </div>
-          <p className="text-[13px] mb-8 text-brown-light dark:text-[#777]">
-            Votre adresse de livraison
-          </p>
 
           {addressError && (
             <p className="text-[13px] mb-4 text-red-500">{addressError}</p>
@@ -283,7 +277,7 @@ export default function Profile() {
                   </span>
                 </div>
                 <div className="flex gap-4">
-                  <div className="flex flex-col gap-1 flex-1">
+                  <div className="flex flex-col gap-1 flex-1 min-w-0">
                     <span className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                       VILLE
                     </span>
@@ -291,7 +285,7 @@ export default function Profile() {
                       {address.city}
                     </span>
                   </div>
-                  <div className="flex flex-col gap-1 flex-1">
+                  <div className="flex flex-col gap-1 flex-1 min-w-0">
                     <span className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                       CODE POSTAL
                     </span>
@@ -348,7 +342,7 @@ export default function Profile() {
                 />
               </div>
               <div className="flex gap-4">
-                <div className="flex flex-col gap-1 flex-1">
+                <div className="flex flex-col gap-1 flex-1 min-w-0">
                   <label className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                     VILLE
                   </label>
@@ -361,7 +355,7 @@ export default function Profile() {
                       dark:bg-[#111] dark:border-[#2A2A2A] dark:text-white dark:focus:border-rose-gold"
                   />
                 </div>
-                <div className="flex flex-col gap-1 flex-1">
+                <div className="flex flex-col gap-1 flex-1 min-w-0">
                   <label className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                     CODE POSTAL
                   </label>
@@ -445,12 +439,9 @@ export default function Profile() {
       {/* Section Mes commandes (pleine largeur)       */}
       {/* ============================================ */}
       <div className="w-full max-w-[920px] pt-16 border-t border-gold/40 dark:border-rose-gold/30">
-        <h2 className="font-serif text-[26px] text-brown-dark dark:text-white mb-2">
+        <h2 className="font-serif text-[26px] text-brown-dark dark:text-white mb-8">
           Mes commandes
         </h2>
-        <p className="text-[13px] mb-8 text-brown-light dark:text-[#777]">
-          Historique de vos commandes
-        </p>
 
         {orders.length === 0 ? (
           <div className="flex flex-col items-start gap-4">

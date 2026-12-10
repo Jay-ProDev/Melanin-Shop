@@ -198,7 +198,7 @@ export default function Checkout() {
                   />
                 </div>
                 <div className="flex gap-4">
-                  <div className="flex flex-col gap-1 flex-1">
+                  <div className="flex flex-col gap-1 flex-1 min-w-0">
                     <label className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                       VILLE
                     </label>
@@ -211,7 +211,7 @@ export default function Checkout() {
                         dark:bg-[#111] dark:border-[#2A2A2A] dark:text-white dark:focus:border-rose-gold"
                     />
                   </div>
-                  <div className="flex flex-col gap-1 flex-1">
+                  <div className="flex flex-col gap-1 flex-1 min-w-0">
                     <label className="text-[11px] tracking-[2px] text-brown-light dark:text-[#999]">
                       CODE POSTAL
                     </label>
@@ -307,7 +307,7 @@ export default function Checkout() {
         <div className="flex justify-center">
           <SubmitButton
             pendingText="TRAITEMENT..."
-            className="px-12 py-4 text-[12px] tracking-[2px] font-medium
+            className="px-6 sm:px-12 py-4 text-[12px] tracking-[2px] font-medium
                       text-beige bg-brown hover:bg-brown-dark
                       dark:text-[#0A0A0A] dark:bg-rose-gold dark:hover:bg-rose-gold-dark
                       disabled:opacity-40 disabled:cursor-not-allowed"
