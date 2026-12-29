@@ -61,6 +61,14 @@ export default function OrderDetail() {
   const isConfirmed = order.status === "Confirmed";
   const isShipped = order.status === "Shipped";
 
+  // Étapes d'une commande dans l'ordre (-1 si annulée)
+  const steps = ["Pending", "Confirmed", "Shipped", "Delivered"];
+  const currentStep = steps.indexOf(order.status);
+
+  // Textes et icônes affichés au client, dans le même ordre
+  const labels = ["Commandée", "Payée", "Expédiée", "Livrée"];
+  const icons = ["🛍️", "💳", "📦", "🏠"];
+
   const handleResumePayment = async () => {
     setActionError("");
     const result = await createPaymentSession(order.id);
@@ -119,6 +127,53 @@ export default function OrderDetail() {
           </span>
         </div>
       </div>
+
+      {/* Suivi de la commande */}
+      {currentStep === -1 ? (
+        <p className="text-center text-[13px] mb-12 text-red-500">
+          Cette commande a été annulée.
+        </p>
+      ) : (
+        <div className="flex items-start mb-12 px-4">
+          {steps.map((step, index) => (
+            <div key={step} className="flex items-start flex-1 last:flex-none">
+              <div className="w-10 flex flex-col items-center gap-2">
+                {/* Rond avec l'icône */}
+                <span
+                  className={`w-10 h-10 rounded-full border-2 flex items-center justify-center text-[18px] ${
+                    index <= currentStep
+                      ? "border-gold bg-beige dark:border-rose-gold dark:bg-[#1A1A1A]"
+                      : "border-beige-dark dark:border-[#2A2A2A] grayscale opacity-40"
+                  }`}
+                >
+                  {icons[index]}
+                </span>
+                {/* Texte sous le rond */}
+                <span
+                  className={`text-[10px] tracking-[1px] uppercase whitespace-nowrap ${
+                    index === currentStep
+                      ? "font-semibold text-brown-dark dark:text-white"
+                      : "text-brown-light dark:text-[#777]"
+                  }`}
+                >
+                  {labels[index]}
+                </span>
+              </div>
+              {/* Trait entre les étapes, sauf après la dernière */}
+              {index < steps.length - 1 && (
+                <div
+                  className={`flex-1 h-0.5 mt-5 mx-1 ${
+                    index < currentStep
+                      ? "bg-gold dark:bg-rose-gold"
+                      : "bg-beige-dark dark:bg-[#2A2A2A]"
+                  }`}
+                />
+              )}
+            </div>
+          ))}
+        </div>
+      )}
+
       {/* Articles */}
       <div className="mb-12">
         <h2 className="font-serif text-[22px] mb-6 text-brown-dark dark:text-white">
